@@ -1,0 +1,50 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+-classpath
+'C:/Users/Acer/.m2/repository/org/netbeans/external/AbsoluteLayout/RELEASE220/AbsoluteLayout-RELEASE220.jar'
+-encoding
+'UTF-8'
+-protected
+-source
+'17'
+-sourcepath
+'C:/Users/Acer/Desktop/Java/StudentGWA/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2024. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/Acer/Desktop/Java/StudentGWA/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'StudentGWA 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'StudentGWA 1.0-SNAPSHOT API'
+project.studentgwa.function
+project.studentgwa
+C:\Users\Acer\.m2\repository\org\netbeans\external\AbsoluteLayout\RELEASE220\AbsoluteLayout-RELEASE220.jar = 1731932451362
+C:\Users\Acer\Desktop\Java\StudentGWA\src\main\java = 1731590958417
+C:\Users\Acer\Desktop\Java\StudentGWA\target\reports\apidocs\allclasses-index.html = 1732279649895
+C:\Users\Acer\Desktop\Java\StudentGWA\target\reports\apidocs\allpackages-index.html = 1732279649899
+C:\Users\Acer\Desktop\Java\StudentGWA\target\reports\apidocs\element-list = 1732279649599
+C:\Users\Acer\Desktop\Java\StudentGWA\target\reports\apidocs\help-doc.html = 1732279650007
+C:\Users\Acer\Desktop\Java\StudentGWA\target\reports\apidocs\index-all.html = 1732279649995
+C:\Users\Acer\Desktop\Java\StudentGWA\target\reports\apidocs\index.html = 1732279649841
+C:\Users\Acer\Desktop\Java\StudentGWA\target\reports\apidocs\jquery-ui.overrides.css = 1732279650064
+C:\Users\Acer\Desktop\Java\StudentGWA\target\reports\apidocs\member-search-index.js = 1732279649912
+C:\Users\Acer\Desktop\Java\StudentGWA\target\reports\apidocs\module-search-index.js = 1732279649901
+C:\Users\Acer\Desktop\Java\StudentGWA\target\reports\apidocs\overview-summary.html = 1732279649999
+C:\Users\Acer\Desktop\Java\StudentGWA\target\reports\apidocs\overview-tree.html = 1732279649828
+C:\Users\Acer\Desktop\Java\StudentGWA\target\reports\apidocs\package-search-index.js = 1732279649904
+C:\Users\Acer\Desktop\Java\StudentGWA\target\reports\apidocs\script.js = 1732279650014
+C:\Users\Acer\Desktop\Java\StudentGWA\target\reports\apidocs\search.js = 1732279650035
+C:\Users\Acer\Desktop\Java\StudentGWA\target\reports\apidocs\serialized-form.html = 1732279649734
+C:\Users\Acer\Desktop\Java\StudentGWA\target\reports\apidocs\stylesheet.css = 1732279650011
+C:\Users\Acer\Desktop\Java\StudentGWA\target\reports\apidocs\tag-search-index.js = 1732279649915
+C:\Users\Acer\Desktop\Java\StudentGWA\target\reports\apidocs\type-search-index.js = 1732279649908
